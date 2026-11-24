@@ -10,7 +10,7 @@
   bibliography=totoc,   % Literaturverzeichnis ins Inhaltsverzeichnis
   listof=totoc,         % Abbildungs-/Tabellenverzeichnis ins Inhaltsverzeichnis
   numbers=noenddot,
-  ngerman
+  english
 ]{scrreprt}
 
 % ----------------------------------------------------------------------------
@@ -18,8 +18,8 @@
 % ----------------------------------------------------------------------------
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[ngerman]{babel}
-\usepackage[autostyle=true,german=quotes]{csquotes}  % \enquote{...}
+\usepackage[english]{babel}
+\usepackage[autostyle=true]{csquotes}  % \enquote{...}
 \usepackage{lmodern}
 \usepackage{microtype}
 
@@ -54,7 +54,7 @@
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{enumitem}
-\usepackage[ruled,vlined,linesnumbered,german]{algorithm2e}
+\usepackage[ruled,vlined,linesnumbered,english]{algorithm2e}
 
 % ----------------------------------------------------------------------------
 %  Literaturverzeichnis
@@ -75,35 +75,35 @@
 %  Hyperlinks und Querverweise (möglichst spät laden)
 % ----------------------------------------------------------------------------
 \usepackage[hidelinks,pdfusetitle]{hyperref}
-\usepackage[ngerman,capitalise,noabbrev]{cleveref}
+\usepackage[english,capitalise,noabbrev]{cleveref}
 
 % ----------------------------------------------------------------------------
 %  Theorem-Umgebungen (gemeinsame Nummerierung pro Kapitel)
 % ----------------------------------------------------------------------------
-\declaretheorem[name=Satz,numberwithin=chapter]{satz}
+\declaretheorem[name=Theorem,numberwithin=chapter]{satz}
 \declaretheorem[name=Lemma,sibling=satz]{lemma}
-\declaretheorem[name=Korollar,sibling=satz]{korollar}
+\declaretheorem[name=Corollary,sibling=satz]{korollar}
 \declaretheorem[name=Proposition,sibling=satz]{proposition}
-\declaretheorem[name=Vermutung,sibling=satz]{vermutung}
+\declaretheorem[name=Conjecture,sibling=satz]{vermutung}
 \declaretheorem[name=Definition,style=definition,sibling=satz]{definition}
-\declaretheorem[name=Beispiel,style=definition,sibling=satz]{beispiel}
+\declaretheorem[name=Example,style=definition,sibling=satz]{beispiel}
 \declaretheorem[name=Problem,style=definition,sibling=satz]{problem}
-\declaretheorem[name=Bemerkung,style=remark,sibling=satz]{bemerkung}
+\declaretheorem[name=Remark,style=remark,sibling=satz]{bemerkung}
 
 \renewcommand{\qedsymbol}{$\blacksquare$}
 \numberwithin{equation}{chapter}
 
 % cleveref-Namen für eigene Umgebungen
-\crefname{satz}{Satz}{Sätze}
-\crefname{lemma}{Lemma}{Lemmata}
-\crefname{korollar}{Korollar}{Korollare}
-\crefname{proposition}{Proposition}{Propositionen}
-\crefname{vermutung}{Vermutung}{Vermutungen}
-\crefname{definition}{Definition}{Definitionen}
-\crefname{beispiel}{Beispiel}{Beispiele}
-\crefname{problem}{Problem}{Probleme}
-\crefname{bemerkung}{Bemerkung}{Bemerkungen}
-\crefname{algocf}{Algorithmus}{Algorithmen}
+\crefname{satz}{Theorem}{Theorems}
+\crefname{lemma}{Lemma}{Lemmas}
+\crefname{korollar}{Corollary}{Corollaries}
+\crefname{proposition}{Proposition}{Propositions}
+\crefname{vermutung}{Conjecture}{Conjectures}
+\crefname{definition}{Definition}{Definitions}
+\crefname{beispiel}{Example}{Examples}
+\crefname{problem}{Problem}{Problems}
+\crefname{bemerkung}{Remark}{Remarks}
+\crefname{algocf}{Algorithm}{Algorithms}
 
 % ----------------------------------------------------------------------------
 %  Eigene Makros
@@ -124,7 +124,7 @@
 % ----------------------------------------------------------------------------
 %  Metadaten
 % ----------------------------------------------------------------------------
-\newcommand{\arbeitTitel}{Titel}
+\newcommand{\arbeitTitel}{The Domatic Number Problem on Different Graph Classes and a General Approach with Decision Diagrams}
 \newcommand{\arbeitAutor}{Nils Bosbach}
 \newcommand{\arbeitMatrikel}{433132}
 \newcommand{\arbeitBetreuer}{Prof. Dr. Ir. Arie M.C.A. Koster}
@@ -143,23 +143,23 @@
 \pagenumbering{alph}  % eigene Seitennummern für die Titelseite (vermeidet doppelte PDF-Anker)
 \begin{titlepage}
   \centering
-  \includegraphics[width=\textwidth]{rwth_mathe2_rgb_de.png}\par
+  \includegraphics[width=\textwidth]{rwth_mathe2_rgb_eng.png}\par
   \vspace*{3cm}
-  {\huge\bfseries \arbeitTitel\par}
+  {\LARGE\bfseries \arbeitTitel\par}
   \vspace{1.5cm}
-  {\Large Masterarbeit\par}
+  {\Large Master's Thesis\par}
   \vspace{0.5cm}
-  {\large im Studiengang Mathematik\par}
+  {\large in Mathematics\par}
   \vspace{2cm}
-  {\large vorgelegt von\par}
+  {\large submitted by\par}
   \vspace{0.3cm}
   {\Large \arbeitAutor\par}
-  {Matrikelnummer: \arbeitMatrikel\par}
+  {Student ID: \arbeitMatrikel\par}
   \vfill
   \begin{tabular}{ll}
-    Erstgutachter:  & \arbeitBetreuer \\
-    Zweitgutachter: & \arbeitZweitgutachter \\
-    Abgabedatum:    & \arbeitDatum
+    First examiner:  & \arbeitBetreuer \\
+    Second examiner: & \arbeitZweitgutachter \\
+    Submission date: & \arbeitDatum
   \end{tabular}
 \end{titlepage}
 
@@ -176,8 +176,19 @@
 \cleardoublepage
 \pagenumbering{arabic}
 
-\chapter{Einleitung}\label{ch:einleitung}
-
+\chapter{Introduction}\label{ch:introduction}
+\chapter{Definitions}
+\chapter{The Domatic Number on Special Graph Classes}
+\section{Grid Graphs}
+\section{\texorpdfstring{$k$}{k}-Partite Graphs}
+\subsection{Bipartite Graphs}
+\subsection{Complete \texorpdfstring{$k$}{k}-Partite Graphs}
+\section{Strongly Chordal Graphs}
+\section{Graphs of Bounded Treewidth}
+\subsection{A Dynamic Program}
+\chapter{Decision Diagrams}
+\chapter{A General Algorithm}
+\chapter{Conclusion}
 % ----------------------------------------------------------------------------
 %  Anhang
 % ----------------------------------------------------------------------------
@@ -187,6 +198,6 @@
 % ----------------------------------------------------------------------------
 %  Literaturverzeichnis
 % ----------------------------------------------------------------------------
-\printbibliography[heading=bibintoc,title={Literaturverzeichnis}]
+\printbibliography[heading=bibintoc,title={Bibliography}]
 
 \end{document}
